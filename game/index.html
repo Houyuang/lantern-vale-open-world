@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Vale — an open-world courier career</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="vignette"></div>
+<header id="topbar">
+  <div id="brand">🏮 LANTERN VALE</div>
+  <div id="career-chip">Courier Rank 1 · Wayfarer</div>
+  <div id="weather-chip">☀ Clear · grip 100% · pay ×1.0</div>
+  <div id="clock-chip">Day 1 · 09:12</div>
+  <div id="coin-chip">◉ 140 lanterns</div>
+</header>
+<section id="quest-card">
+  <div class="card-kicker">ACTIVE CONTRACT <span id="quest-no">7 / 36</span></div>
+  <h1 id="quest-title">Deliver the tide charts to Gullwatch Light</h1>
+  <p id="quest-body">Pick up the sealed charts at Port Saffron, then cross the causeway before the fog front closes it. Rain pays +40%.</p>
+  <div id="quest-meta"><span id="quest-dist">◆ 212 m</span><span id="quest-pay">◉ 90</span><span id="quest-risk">⚠ fog front in 03:40</span></div>
+  <div id="route-bar"><i id="route-fill"></i></div>
+  <div id="route-label">ROUTE · Port Saffron → Causeway → Gullwatch Light</div>
+</section>
+<aside id="district-card">
+  <div class="card-kicker">NOW ENTERING</div>
+  <h2 id="district-name">Port Saffron</h2>
+  <p id="district-note">Fish market, ferry bells, and the fastest scooter ramp in the vale.</p>
+  <div id="district-stats">Discovery 3/7 districts · 9/24 badges</div>
+</aside>
+<canvas id="minimap" width="232" height="232"></canvas>
+<div id="compass"><span>W</span><b id="compass-needle">◆ N</b><span>E</span><em id="compass-target">target 38°</em></div>
+<div id="meters">
+  <label>STAMINA <i><b id="stamina-fill"></b></i></label>
+  <label id="speed-label">ON FOOT <i><b id="speed-fill"></b></i></label>
+  <div id="speed-read">0 km/h · E ride · Shift sprint · Space jump</div>
+</div>
+<div id="toast"></div>
+<div id="prompt"></div>
+<nav id="keys">WASD move · mouse drag camera · wheel zoom · <b>E</b> ride/dismount · <b>F</b> interact · <b>M</b> map · <b>C</b> contracts · <b>B</b> upgrades · <b>P</b> badges</nav>
+<section id="panel" hidden></section>
+<section id="title-screen">
+  <div class="title-inner">
+    <div class="title-kicker">AN OPEN-WORLD COURIER CAREER · 7 DISTRICTS · 36 CONTRACTS</div>
+    <h1>LANTERN<br>VALE</h1>
+    <p>Cross one living valley on foot, by scooter, cart and skiff. Weather rewrites every route: fog hides the causeway, rain pays more, wind pushes the high road. Earn lanterns, upgrade your kit, and relight the seven district beacons.</p>
+    <button id="start-btn">▶ &nbsp;Start Day 1 in Port Saffron</button>
+    <div class="title-grid">
+      <span>🗺 7 districts</span><span>📦 36 contracts</span><span>🛵 3 rides</span>
+      <span>⚙ 18 upgrades</span><span>🏅 24 badges</span><span>🌦 4 weather fronts</span>
+    </div>
+  </div>
+</section>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

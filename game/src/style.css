@@ -1,0 +1,54 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#8fd0e8;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#17303a}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+#vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 58%,rgba(10,35,50,.28) 100%)}
+#topbar{position:fixed;top:14px;left:16px;right:16px;display:flex;gap:10px;align-items:center;pointer-events:none}
+#brand{background:#123c4d;color:#ffd98a;font-weight:900;letter-spacing:.14em;padding:10px 16px;border-radius:14px;font-size:19px;box-shadow:0 8px 24px rgba(0,40,60,.35);border:2px solid #ffd98a66}
+#topbar div:not(#brand){background:rgba(255,251,238,.92);padding:9px 13px;border-radius:12px;font-weight:800;font-size:14px;box-shadow:0 6px 18px rgba(0,40,60,.22)}
+#coin-chip{margin-left:auto;color:#9a6200}
+#quest-card{position:fixed;left:16px;top:78px;width:372px;background:linear-gradient(160deg,rgba(255,251,238,.96),rgba(255,240,205,.94));border:2px solid #e8b34b;border-radius:18px;padding:15px 17px 13px;box-shadow:0 14px 34px rgba(0,40,60,.32)}
+.card-kicker{font-size:11px;font-weight:900;letter-spacing:.22em;color:#b5760a;display:flex;justify-content:space-between}
+#quest-card h1{font-size:23px;line-height:1.12;margin:6px 0 7px;color:#123c4d}
+#quest-card p{margin:0;font-size:14.5px;line-height:1.38;color:#40565f}
+#quest-meta{display:flex;gap:14px;margin:10px 0 8px;font-weight:900;font-size:14px;color:#0d6e5f}
+#quest-meta #quest-risk{color:#c2501e}
+#route-bar{height:9px;background:#d9e4dd;border-radius:99px;overflow:hidden}
+#route-fill{display:block;height:100%;width:38%;background:repeating-linear-gradient(45deg,#ffb340 0 10px,#ff8a3d 10px 20px);border-radius:99px}
+#route-label{margin-top:6px;font-size:11.5px;font-weight:900;letter-spacing:.08em;color:#6b7d84}
+#district-card{position:fixed;right:16px;top:78px;width:264px;background:rgba(18,60,77,.88);color:#eaf6f4;border:2px solid #7fd4c166;border-radius:18px;padding:13px 16px;box-shadow:0 14px 34px rgba(0,40,60,.32)}
+#district-card .card-kicker{color:#ffd98a}
+#district-card h2{margin:4px 0 4px;font-size:25px}
+#district-card p{margin:0;font-size:13.5px;line-height:1.35;color:#c8e4de}
+#district-stats{margin-top:9px;font-size:12.5px;font-weight:900;color:#ffd98a}
+#minimap{position:fixed;right:16px;bottom:52px;width:232px;height:232px;border-radius:50%;border:4px solid rgba(255,251,238,.95);box-shadow:0 14px 34px rgba(0,40,60,.4);background:#9fd08a}
+#compass{position:fixed;top:78px;left:50%;transform:translateX(-50%);background:rgba(18,60,77,.82);color:#eaf6f4;border-radius:99px;padding:7px 18px;font-weight:900;letter-spacing:.2em;display:flex;gap:16px;align-items:center}
+#compass b{color:#ffd98a}#compass em{font-style:normal;letter-spacing:.02em;color:#9fd8cb;font-size:12px}
+#meters{position:fixed;left:16px;bottom:52px;width:300px;background:rgba(18,60,77,.86);border-radius:16px;padding:12px 15px;color:#eaf6f4;box-shadow:0 12px 28px rgba(0,40,60,.3)}
+#meters label{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:900;letter-spacing:.16em;margin:4px 0}
+#meters i{flex:1;height:10px;background:#ffffff2b;border-radius:99px;overflow:hidden}
+#meters i b{display:block;height:100%;width:82%;background:linear-gradient(90deg,#37d99a,#b8f26d);border-radius:99px}
+#speed-fill{width:24%;background:linear-gradient(90deg,#ffb340,#ff6b4a)!important}
+#speed-read{font-size:12.5px;font-weight:800;color:#c8e4de;margin-top:6px}
+#keys{position:fixed;left:50%;transform:translateX(-50%);bottom:13px;background:rgba(255,251,238,.9);padding:7px 16px;border-radius:99px;font-size:12.5px;font-weight:700;color:#40565f;white-space:nowrap}
+#toast{position:fixed;left:50%;top:24%;transform:translate(-50%,-8px);background:#123c4d;color:#ffd98a;font-size:24px;font-weight:900;padding:14px 26px;border-radius:16px;border:2px solid #ffd98a;opacity:0;transition:.25s;pointer-events:none;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#prompt{position:fixed;left:50%;bottom:118px;transform:translateX(-50%);background:rgba(255,251,238,.95);font-weight:900;padding:9px 18px;border-radius:99px;display:none;box-shadow:0 10px 24px rgba(0,40,60,.3)}
+#panel{position:fixed;inset:64px 86px;background:linear-gradient(160deg,#fffbee,#ffefc9);border:3px solid #e8b34b;border-radius:26px;padding:26px 32px;box-shadow:0 30px 80px rgba(0,30,50,.45);overflow:auto}
+#panel h2{margin:0 0 4px;font-size:34px;color:#123c4d}
+#panel .sub{color:#6b7d84;font-weight:800;margin-bottom:16px}
+.panel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.panel-card{background:#fff;border:2px solid #ead9ae;border-radius:16px;padding:13px 15px}
+.panel-card b{color:#123c4d;font-size:16px}
+.panel-card p{margin:5px 0;font-size:13px;color:#5a6d74;line-height:1.35}
+.panel-card .tag{font-size:11px;font-weight:900;letter-spacing:.12em;color:#b5760a}
+.panel-card.done{border-color:#37d99a;background:#effff5}
+.panel-card.locked{opacity:.55}
+#panel canvas{width:100%;border-radius:18px;border:3px solid #123c4d}
+#title-screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(90deg,rgba(10,45,65,.72),rgba(10,45,65,.18) 62%,transparent)}
+.title-inner{max-width:620px;margin-right:auto;margin-left:6vw;color:#fff}
+.title-kicker{font-weight:900;letter-spacing:.22em;color:#ffd98a;font-size:13px}
+.title-inner h1{font-size:104px;line-height:.92;margin:12px 0;color:#fff;text-shadow:0 8px 0 #123c4d,0 22px 44px rgba(0,0,0,.4)}
+.title-inner p{font-size:18px;line-height:1.5;color:#eaf6f4;max-width:540px}
+#start-btn{font:inherit;font-size:19px;font-weight:900;background:linear-gradient(180deg,#ffc44d,#ff8a3d);color:#4a2a00;border:0;border-radius:16px;padding:16px 26px;cursor:pointer;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.title-grid{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px;max-width:560px}
+.title-grid span{background:rgba(255,251,238,.94);color:#123c4d;font-weight:900;padding:8px 13px;border-radius:99px;font-size:14px}
+@media(max-width:900px){#district-card,#compass{display:none}#quest-card{width:300px}.title-inner h1{font-size:64px}}
