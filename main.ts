@@ -1,7 +1,7 @@
 // Lantern Vale entry program (Node 22, standard library only).
 // Hands in game/ + screenshots/ and writes dossier.json with the vendored
 // make.fun library, exactly the contract the gate re-runs byte for byte.
-import { cpSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildDossier } from "./vendor/makefun-game.ts";
@@ -15,6 +15,9 @@ mkdirSync(join(out, "screenshots"), { recursive: true });
 if (existsSync(join(here, "screenshots"))) {
   cpSync(join(here, "screenshots"), join(out, "screenshots"), { recursive: true });
 }
+// Self-check before hand-in: the judged artifact needs its four screenshots.
+const shots = readdirSync(join(out, "screenshots")).filter((f) => f.endsWith(".jpg"));
+if (shots.length !== 4) throw new Error(`expected 4 screenshots, found ${shots.length}`);
 writeFileSync(
   join(out, "dossier.json"),
   buildDossier(out, {
